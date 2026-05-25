@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="roxo">#7345D6</color>
+    <color name="roxo_escuro">#6743A5</color>
+    <color name="marrom">#594747</color>
+    <color name="preto">#2E2E2E</color>
+    <color name="bege">#BFAB93</color>
+    <color name="branco">#FFFFFF</color>
+
+</resources>
